@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAR — Build Smarter</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-icon"><i class="fa-solid fa-star"></i></span>
+        STAR
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__list" id="navList">
+        <li class="nav__item"><a href="#home"     class="nav__link active">Home</a></li>
+        <li class="nav__item"><a href="#features" class="nav__link">Features</a></li>
+
+        <!-- Services Dropdown -->
+        <li class="nav__item nav__item--dropdown">
+          <a href="#services" class="nav__link nav__link--dropdown">
+            Services <i class="fa-solid fa-chevron-down nav__chevron"></i>
+          </a>
+          <ul class="dropdown">
+            <li><a href="#services" class="dropdown__link"><i class="fa-solid fa-code"></i> Web Development</a></li>
+            <li><a href="#services" class="dropdown__link"><i class="fa-solid fa-mobile-screen"></i> App Development</a></li>
+            <li><a href="#services" class="dropdown__link"><i class="fa-solid fa-pen-nib"></i> UI/UX Design</a></li>
+            <li><a href="#services" class="dropdown__link"><i class="fa-solid fa-chart-line"></i> Digital Marketing</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- CTA Button (desktop) -->
+      <a href="#contact" class="btn btn--nav">Get in Touch</a>
+
+      <!-- Hamburger Toggle -->
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+
+    <!-- Animated gradient orbs -->
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__orb hero__orb--3"></div>
+
+    <!-- Floating stat cards -->
+    <div class="hero__card hero__card--left reveal-fade">
+      <i class="fa-solid fa-bolt hero__card-icon"></i>
+      <div>
+        <p class="hero__card-num">10x</p>
+        <p class="hero__card-label">Faster delivery</p>
+      </div>
+    </div>
+    <div class="hero__card hero__card--right reveal-fade">
+      <i class="fa-solid fa-users hero__card-icon"></i>
+      <div>
+        <p class="hero__card-num">500+</p>
+        <p class="hero__card-label">Happy clients</p>
+      </div>
+    </div>
+
+    <div class="hero__content container">
+      <span class="hero__badge reveal-up">✦ Trusted by 500+ businesses worldwide</span>
+      <h1 class="hero__title reveal-up">
+        Build Smarter<br />with <span class="hero__title-gradient">STAR</span>
+      </h1>
+      <p class="hero__tagline reveal-up">
+        Empowering businesses with innovative digital solutions,<br class="hide-sm" />
+        modern design, and scalable technology.
+      </p>
+      <div class="hero__actions reveal-up">
+        <a href="#contact" class="btn btn--primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#features" class="btn btn--ghost">See Features</a>
+      </div>
+      <div class="hero__trust reveal-up">
+        <p class="hero__trust-label">Powered by the same stack as</p>
+        <div class="hero__trust-logos">
+          <span>Stripe</span>
+          <span>Notion</span>
+          <span>Linear</span>
+          <span>Vercel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero image / mock dashboard -->
+    <div class="hero__visual container reveal-up">
+      <div class="hero__dashboard">
+        <div class="dashboard__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="dashboard__url">app.star.io / dashboard</span>
+        </div>
+        <div class="dashboard__body">
+          <div class="dashboard__sidebar">
+            <div class="db-icon active"><i class="fa-solid fa-house"></i></div>
+            <div class="db-icon"><i class="fa-solid fa-chart-pie"></i></div>
+            <div class="db-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="db-icon"><i class="fa-solid fa-gear"></i></div>
+          </div>
+          <div class="dashboard__main">
+            <div class="db-stat"><span class="db-stat__n">98%</span><span class="db-stat__l">Uptime</span></div>
+            <div class="db-stat"><span class="db-stat__n">2.4s</span><span class="db-stat__l">Load time</span></div>
+            <div class="db-stat"><span class="db-stat__n">A+</span><span class="db-stat__l">Security</span></div>
+            <div class="db-chart">
+              <div class="db-bar" style="--h:55%"></div>
+              <div class="db-bar" style="--h:80%"></div>
+              <div class="db-bar" style="--h:65%"></div>
+              <div class="db-bar" style="--h:90%"></div>
+              <div class="db-bar active" style="--h:75%"></div>
+              <div class="db-bar" style="--h:85%"></div>
+              <div class="db-bar" style="--h:70%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__eyebrow">Why Choose STAR</span>
+        <h2 class="section__title">Built for the modern web</h2>
+        <p class="section__sub">Every tool we ship is designed with performance, reliability, and developer experience at its core.</p>
+      </div>
+
+      <div class="features__grid">
+
+        <article class="feature-card reveal-up">
+          <div class="feature-card__icon-wrap feature-card__icon-wrap--blue">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <h3 class="feature-card__title">Fast Performance</h3>
+          <p class="feature-card__text">Optimized for speed and efficiency — deliver sub-second experiences that keep users engaged and conversions high.</p>
+          <a href="#" class="feature-card__link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="feature-card reveal-up" data-delay="100">
+          <div class="feature-card__icon-wrap feature-card__icon-wrap--purple">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3 class="feature-card__title">Fully Responsive</h3>
+          <p class="feature-card__text">Works seamlessly on all devices — from ultrawide monitors to the smallest smartphone screens without compromise.</p>
+          <a href="#" class="feature-card__link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="feature-card reveal-up" data-delay="200">
+          <div class="feature-card__icon-wrap feature-card__icon-wrap--cyan">
+            <i class="fa-solid fa-cloud"></i>
+          </div>
+          <h3 class="feature-card__title">Scalable Solutions</h3>
+          <p class="feature-card__text">Designed to grow with your business — elastic infrastructure that handles traffic spikes with zero downtime.</p>
+          <a href="#" class="feature-card__link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="feature-card reveal-up" data-delay="300">
+          <div class="feature-card__icon-wrap feature-card__icon-wrap--violet">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="feature-card__title">Secure Platform</h3>
+          <p class="feature-card__text">Enterprise-grade security and reliability — SOC 2 compliant, end-to-end encrypted, with 24/7 threat monitoring.</p>
+          <a href="#" class="feature-card__link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__eyebrow">What We Do</span>
+        <h2 class="section__title">Services built to scale</h2>
+        <p class="section__sub">From ideation to launch, our end-to-end digital services turn your vision into a market-ready product.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal-up">
+          <div class="service-card__top">
+            <div class="service-card__icon"><i class="fa-solid fa-code"></i></div>
+            <span class="service-card__tag">Development</span>
+          </div>
+          <h3 class="service-card__title">Web Development</h3>
+          <p class="service-card__text">High-performance websites and web apps built with modern frameworks, optimized for speed, SEO, and conversion.</p>
+          <ul class="service-card__list">
+            <li><i class="fa-solid fa-check"></i> React / Next.js</li>
+            <li><i class="fa-solid fa-check"></i> Custom CMS</li>
+            <li><i class="fa-solid fa-check"></i> API Integration</li>
+          </ul>
+          <a href="#contact" class="btn btn--service">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="100">
+          <div class="service-card__top">
+            <div class="service-card__icon service-card__icon--purple"><i class="fa-solid fa-mobile-screen"></i></div>
+            <span class="service-card__tag service-card__tag--purple">Mobile</span>
+          </div>
+          <h3 class="service-card__title">Mobile App Development</h3>
+          <p class="service-card__text">Cross-platform and native apps that delight users — from MVP to full-featured product, shipped on time.</p>
+          <ul class="service-card__list">
+            <li><i class="fa-solid fa-check"></i> iOS & Android</li>
+            <li><i class="fa-solid fa-check"></i> React Native</li>
+            <li><i class="fa-solid fa-check"></i> Push Notifications</li>
+          </ul>
+          <a href="#contact" class="btn btn--service">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="200">
+          <div class="service-card__top">
+            <div class="service-card__icon service-card__icon--cyan"><i class="fa-solid fa-pen-nib"></i></div>
+            <span class="service-card__tag service-card__tag--cyan">Design</span>
+          </div>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__text">User-centered design systems and interfaces that balance beauty with function — crafted to convert.</p>
+          <ul class="service-card__list">
+            <li><i class="fa-solid fa-check"></i> Figma Prototypes</li>
+            <li><i class="fa-solid fa-check"></i> Design Systems</li>
+            <li><i class="fa-solid fa-check"></i> Usability Testing</li>
+          </ul>
+          <a href="#contact" class="btn btn--service">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="300">
+          <div class="service-card__top">
+            <div class="service-card__icon service-card__icon--violet"><i class="fa-solid fa-chart-line"></i></div>
+            <span class="service-card__tag service-card__tag--violet">Growth</span>
+          </div>
+          <h3 class="service-card__title">Digital Marketing</h3>
+          <p class="service-card__text">Data-driven campaigns that grow your audience, increase visibility, and turn clicks into lasting customers.</p>
+          <ul class="service-card__list">
+            <li><i class="fa-solid fa-check"></i> SEO & SEM</li>
+            <li><i class="fa-solid fa-check"></i> Social Media</li>
+            <li><i class="fa-solid fa-check"></i> Analytics</li>
+          </ul>
+          <a href="#contact" class="btn btn--service">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BANNER ===================== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stats__item reveal-up">
+          <span class="stats__num" data-target="500">0</span><span class="stats__plus">+</span>
+          <p class="stats__label">Projects Delivered</p>
+        </div>
+        <div class="stats__item reveal-up" data-delay="100">
+          <span class="stats__num" data-target="98">0</span><span class="stats__plus">%</span>
+          <p class="stats__label">Client Satisfaction</p>
+        </div>
+        <div class="stats__item reveal-up" data-delay="200">
+          <span class="stats__num" data-target="12">0</span><span class="stats__plus">+</span>
+          <p class="stats__label">Countries Served</p>
+        </div>
+        <div class="stats__item reveal-up" data-delay="300">
+          <span class="stats__num" data-target="7">0</span><span class="stats__plus">x</span>
+          <p class="stats__label">Average ROI Boost</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+
+        <div class="contact__info reveal-up">
+          <span class="section__eyebrow">Get in Touch</span>
+          <h2 class="section__title">Let's build something<br />great together</h2>
+          <p class="contact__desc">Have a project in mind? Drop us a message and our team will get back to you within 24 hours.</p>
+          <ul class="contact__details">
+            <li><i class="fa-solid fa-envelope"></i> hello@star.io</li>
+            <li><i class="fa-solid fa-phone"></i> +91 1234567890</li>
+            <li><i class="fa-solid fa-location-dot"></i>tamil nadu , india</li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal-up glass-card" id="contactForm" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Full Name</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">Email Address</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="jane@company.com" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">Message</label>
+            <textarea class="form__input form__textarea" id="message" name="message" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span id="btnText">Send Message</span>
+            <i class="fa-solid fa-paper-plane" id="btnIcon"></i>
+          </button>
+          <p class="form__success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i> Message sent! We'll be in touch soon.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo footer__logo">
+            <span class="nav__logo-icon"><i class="fa-solid fa-star"></i></span>
+            STAR
+          </a>
+          <p class="footer__tagline">Building smarter digital products for ambitious teams around the world.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"  class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"  class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"   class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">App Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Digital Marketing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Legal</h4>
+          <ul class="footer__links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 STAR. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
